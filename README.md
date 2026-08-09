@@ -1,4 +1,4 @@
-﻿<!--
+<!--
   README de perfil de GitHub.
   Para que se muestre en tu perfil: sube esta carpeta al repositorio
   que se llama igual que tu usuario: github.com/sebastianmalbaceda (rama main).
@@ -7,7 +7,7 @@
 -->
 
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="Sebastián Malbaceda — perfil"/>
+  <img src="assets/header.svg" width="100%" alt="Sebastián Malbaceda Leyva — perfil"/>
 </div>
 
 <p align="center">
@@ -36,7 +36,7 @@ Ingeniería con foco en IA: modelos, algoritmos y datos convertidos en producto.
 
 <p align="center"><code>02 — cómo trabajo</code></p>
 
-- **Sistemas, no scripts** — el modelo, la API, el dato y la interfaz forman un solo sistema coherente.
+- **Sistemas, no scripts** — el modelo, el API, el dato y la interfaz forman un solo sistema coherente.
 - **Rigor sobre ruido** — métricas claras y experimentos bien diseñados antes que resultados llamativos.
 - **Producto, no demo** — que se use y se mantenga, con atención al detalle.
 

@@ -1,76 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
-  <title>Stack tecnológico</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Stack — tooling de Sebastián Malbaceda</title>
+  <desc id="desc">Ventana del código: herramientas y dominio</desc>
+
   <style>
-    .chip { fill: rgba(30, 38, 52, 0.85); }
-    .chip-line { stroke: rgba(255,255,255,0.08); }
-    .cat { fill: #64758a; }
-    .val { fill: #c9d6e5; }
-    .mono { font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", monospace; }
-    @keyframes barGrow {
-      0% { transform: scaleX(0.2); opacity: 0.5; }
-      50% { transform: scaleX(1); }
-      100% { transform: scaleX(0.2); opacity: 0.5; }
+    .bg { fill: #0a0c10; }
+    .hairline { stroke: rgba(255, 255, 255, 0.07); }
+    .dot-hairline { stroke: rgba(255, 255, 255, 0.06); }
+    .chip { fill: rgba(255, 255, 255, 0.04); }
+    .chip-line { stroke: rgba(255, 255, 255, 0.08); }
+    .mono { font-family: "JetBrains Mono", "SF Mono", "Cascadia Code", "Consolas", monospace; }
+    .dim { fill: #64758a; }
+    .mid { fill: #9db0c6; }
+    .bright { fill: #e8eef7; }
+    .acc { fill: #fb923c; }
+    .bar { fill: #1c2128; }
+    .bar-fill { fill: url(#accG); }
+
+    @keyframes growX {
+      0% { transform: scaleX(0.02); opacity: 0; }
+      45% { opacity: 1; }
+      100% { transform: scaleX(1); opacity: 1; }
     }
-    @keyframes dotPing {
-      0%, 100% { opacity: 0.25; }
-      50% { opacity: 1; }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
     }
-    .bar { transform-box: fill-box; transform-origin: left center; animation: barGrow 4.5s ease-in-out infinite; }
-    .bar2 { transform-box: fill-box; transform-origin: left center; animation: barGrow 4.5s ease-in-out infinite; animation-delay: 0.9s; }
-    .bar3 { transform-box: fill-box; transform-origin: left center; animation: barGrow 4.5s ease-in-out infinite; animation-delay: 1.8s; }
-    .bar4 { transform-box: fill-box; transform-origin: left center; animation: barGrow 4.5s ease-in-out infinite; animation-delay: 2.7s; }
-    .ping { animation: dotPing 2.6s ease-in-out infinite; }
-    .ping2 { animation: dotPing 2.6s ease-in-out infinite; animation-delay: 0.65s; }
-    .ping3 { animation: dotPing 2.6s ease-in-out infinite; animation-delay: 1.3s; }
-    .ping4 { animation: dotPing 2.6s ease-in-out infinite; animation-delay: 1.95s; }
+    .grow { transform-box: fill-box; transform-origin: left; animation: growX 1.4s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+    .idea-dot { animation: dotPulse 2.4s ease-in-out infinite; }
   </style>
 
   <defs>
-    <linearGradient id="panelG" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0d1017"/>
-      <stop offset="0.5" stop-color="#0a0c10"/>
-      <stop offset="1" stop-color="#0d1017"/>
+    <linearGradient id="bgG" x1="0" y1="0" x2="900" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0a0c10"/>
+      <stop offset="0.5" stop-color="#0d1017"/>
+      <stop offset="1" stop-color="#0a0c10"/>
+    </linearGradient>
+    <linearGradient id="accG" x1="0" y1="0" x2="100%" y2="0">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#fbbf24"/>
     </linearGradient>
   </defs>
 
-  <rect width="900" height="320" rx="20" fill="url(#panelG)"/>
-  <rect x="0.5" y="0.5" width="899" height="319" rx="20" fill="none" stroke="rgba(255,255,255,0.07)"/>
+  <rect class="bg" width="900" height="300" rx="14" fill="url(#bgG)"/>
+  <rect class="hairline" x="0.5" y="0.5" width="899" height="299" rx="14"/>
 
-  <text class="mono cat" x="40" y="42" font-size="11" letter-spacing="2">CAJA DE HERRAMIENTAS</text>
+  <!-- window chrome -->
+  <g>
+    <circle cx="22" cy="20" r="7" fill="#ff5f57"/>
+    <circle cx="43" cy="20" r="7" fill="#febc2e"/>
+    <circle cx="64" cy="20" r="7" fill="#28c840"/>
+    <text class="mono dim" x="450" y="25" font-size="10" letter-spacing="2" text-anchor="middle">skills — toolbox.toml</text>
+    <text class="mono dim" x="870" y="25" font-size="10" letter-spacing="1" text-anchor="end">tooling</text>
+  </g>
+  <path class="dot-hairline" d="M0 40 H900"/>
 
-  <g class="mono" font-size="12">
-    <!-- row 1 -->
-    <text class="cat" x="40" y="78">inteligencia artificial</text>
-    <text class="val" x="260" y="78">PyTorch · TensorFlow · scikit-learn · OpenCV · LLMs · RAG</text>
-    <!-- row 2 -->
-    <text class="cat" x="40" y="112">lenguajes</text>
-    <text class="val" x="260" y="112">Python · TypeScript · JavaScript · C · C++ · R · Java · PHP · SQL · Bash</text>
-    <!-- row 3 -->
-    <text class="cat" x="40" y="146">frontend</text>
-    <text class="val" x="260" y="146">React · Next.js · Astro · Tailwind CSS · HTML · CSS</text>
-    <!-- row 4 -->
-    <text class="cat" x="40" y="180">backend</text>
-    <text class="val" x="260" y="180">Node.js · Express · NestJS · REST APIs · GraphQL · WebSockets</text>
-    <!-- row 5 -->
-    <text class="cat" x="40" y="214">datos y cloud</text>
-    <text class="val" x="260" y="214">PostgreSQL · MySQL · Redis · Prisma · Docker · GitHub Actions · GCP</text>
-    <!-- row 6 -->
-    <text class="cat" x="40" y="248">métodos</text>
-    <text class="val" x="260" y="248">álgebra lineal · probabilidad · estadística · optimización · system design</text>
+  <!-- izquierda: dominio (barras) -->
+  <g class="mono">
+    <text class="dim" x="72" y="76" font-size="11" letter-spacing="2">DOMINIO</text>
   </g>
 
-  <!-- animated bars -->
-  <g transform="translate(40 282)">
-    <rect class="bar" x="0" y="0" width="96" height="4" rx="2" fill="#fb923c"/>
-    <rect class="bar2" x="108" y="0" width="96" height="4" rx="2" fill="#fbbf24"/>
-    <rect class="bar3" x="216" y="0" width="96" height="4" rx="2" fill="#4ade80"/>
-    <rect class="bar4" x="324" y="0" width="96" height="4" rx="2" fill="#38bdf8"/>
+  <g class="mono">
+    <text class="mid" x="72" y="116" font-size="12">machine learning</text>
+    <rect class="bar" x="220" y="106" width="240" height="7" rx="3.5"/>
+    <rect class="bar-fill grow" x="220" y="106" width="240" height="7" rx="3.5"/>
+    <text class="dim" x="480" y="116" font-size="11">94%</text>
+
+    <text class="mid" x="72" y="156" font-size="12">llm · rag · nlp</text>
+    <rect class="bar" x="220" y="146" width="240" height="7" rx="3.5"/>
+    <rect class="bar-fill grow" x="220" y="146" width="164" height="7" rx="3.5"/>
+    <text class="dim" x="480" y="156" font-size="11">64%</text>
+
+    <text class="mid" x="72" y="196" font-size="12">web · producto</text>
+    <rect class="bar" x="220" y="186" width="240" height="7" rx="3.5"/>
+    <rect class="bar-fill grow" x="220" y="186" width="190" height="7" rx="3.5"/>
+    <text class="dim" x="480" y="196" font-size="11">75%</text>
+
+    <text class="mid" x="72" y="236" font-size="12">visión por computador</text>
+    <rect class="bar" x="220" y="226" width="240" height="7" rx="3.5"/>
+    <rect class="bar-fill grow" x="220" y="226" width="116" height="7" rx="3.5"/>
+    <text class="dim" x="480" y="236" font-size="11">45%</text>
   </g>
 
-  <g transform="translate(470 282)">
-    <circle class="ping" cx="0" cy="2" r="3" fill="#fb7185"/>
-    <circle class="ping2" cx="16" cy="2" r="3" fill="#fb7185"/>
-    <circle class="ping3" cx="32" cy="2" r="3" fill="#fb7185"/>
-    <circle class="ping4" cx="48" cy="2" r="3" fill="#fb7185"/>
+  <!-- derecha: stack real -->
+  <g class="mono">
+    <text class="dim" x="590" y="76" font-size="11" letter-spacing="2">STACK</text>
   </g>
+
+  <g class="mono" font-size="11">
+    <text class="mid" x="590" y="116">python · tensorflow · pytorch · scikit-learn</text>
+    <text class="dim" x="590" y="140">pandas · numpy · jupyter · numpy</text>
+
+    <text class="mid" x="590" y="172">typescript · react · node · express</text>
+    <text class="dim" x="590" y="196">php · postgresql · prisma · docker</text>
+
+    <text class="mid" x="590" y="228">c · c++ · cmake · git</text>
+    <text class="dim" x="590" y="252">openCV · yolov5 · ONNX · keras</text>
+  </g>
+
+  <!-- micro-dots -->
+  <g class="idea-dot">
+    <circle cx="82" cy="274" r="2.5" fill="#4ade80"/>
+    <circle cx="94" cy="274" r="2.5" fill="#fb923c"/>
+    <circle cx="106" cy="274" r="2.5" fill="#38bdf8"/>
+  </g>
+  <text class="mono dim" x="116" y="278" font-size="10">estado · constante aprendizaje</text>
 </svg>

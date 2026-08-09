@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" fill="none">
+  <title>Stack tecnológico</title>
+  <style>
+    .chip { fill: rgba(30, 38, 52, 0.85); }
+    .chip-line { stroke: rgba(255,255,255,0.08); }
+    .cat { fill: #64758a; }
+    .val { fill: #c9d6e5; }
+    .mono { font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", monospace; }
+    @keyframes barGrow {
+      0% { transform: scaleX(0.2); opacity: 0.5; }
+      50% { transform: scaleX(1); }
+      100% { transform: scaleX(0.2); opacity: 0.5; }
+    }
+    @keyframes dotPing {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 1; }
+    }
+    .bar { transform-box: fill-box; transform-origin: left center; animation: barGrow 4.5s ease-in-out infinite; }
+    .bar2 { transform-box: fill-box; transform-origin: left center; animation: barGrow 4.5s ease-in-out infinite; animation-delay: 0.9s; }
+    .bar3 { transform-box: fill-box; transform-origin: left center; animation: barGrow 4.5s ease-in-out infinite; animation-delay: 1.8s; }
+    .bar4 { transform-box: fill-box; transform-origin: left center; animation: barGrow 4.5s ease-in-out infinite; animation-delay: 2.7s; }
+    .ping { animation: dotPing 2.6s ease-in-out infinite; }
+    .ping2 { animation: dotPing 2.6s ease-in-out infinite; animation-delay: 0.65s; }
+    .ping3 { animation: dotPing 2.6s ease-in-out infinite; animation-delay: 1.3s; }
+    .ping4 { animation: dotPing 2.6s ease-in-out infinite; animation-delay: 1.95s; }
+  </style>
+
+  <defs>
+    <linearGradient id="panelG" x1="0" y1="0" x2="900" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0d1017"/>
+      <stop offset="0.5" stop-color="#0a0c10"/>
+      <stop offset="1" stop-color="#0d1017"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="320" rx="20" fill="url(#panelG)"/>
+  <rect x="0.5" y="0.5" width="899" height="319" rx="20" fill="none" stroke="rgba(255,255,255,0.07)"/>
+
+  <text class="mono cat" x="40" y="42" font-size="11" letter-spacing="2">CAJA DE HERRAMIENTAS</text>
+
+  <g class="mono" font-size="12">
+    <!-- row 1 -->
+    <text class="cat" x="40" y="78">inteligencia artificial</text>
+    <text class="val" x="260" y="78">PyTorch · TensorFlow · scikit-learn · OpenCV · LLMs · RAG</text>
+    <!-- row 2 -->
+    <text class="cat" x="40" y="112">lenguajes</text>
+    <text class="val" x="260" y="112">Python · TypeScript · JavaScript · C · C++ · R · Java · PHP · SQL · Bash</text>
+    <!-- row 3 -->
+    <text class="cat" x="40" y="146">frontend</text>
+    <text class="val" x="260" y="146">React · Next.js · Astro · Tailwind CSS · HTML · CSS</text>
+    <!-- row 4 -->
+    <text class="cat" x="40" y="180">backend</text>
+    <text class="val" x="260" y="180">Node.js · Express · NestJS · REST APIs · GraphQL · WebSockets</text>
+    <!-- row 5 -->
+    <text class="cat" x="40" y="214">datos y cloud</text>
+    <text class="val" x="260" y="214">PostgreSQL · MySQL · Redis · Prisma · Docker · GitHub Actions · GCP</text>
+    <!-- row 6 -->
+    <text class="cat" x="40" y="248">métodos</text>
+    <text class="val" x="260" y="248">álgebra lineal · probabilidad · estadística · optimización · system design</text>
+  </g>
+
+  <!-- animated bars -->
+  <g transform="translate(40 282)">
+    <rect class="bar" x="0" y="0" width="96" height="4" rx="2" fill="#fb923c"/>
+    <rect class="bar2" x="108" y="0" width="96" height="4" rx="2" fill="#fbbf24"/>
+    <rect class="bar3" x="216" y="0" width="96" height="4" rx="2" fill="#4ade80"/>
+    <rect class="bar4" x="324" y="0" width="96" height="4" rx="2" fill="#38bdf8"/>
+  </g>
+
+  <g transform="translate(470 282)">
+    <circle class="ping" cx="0" cy="2" r="3" fill="#fb7185"/>
+    <circle class="ping2" cx="16" cy="2" r="3" fill="#fb7185"/>
+    <circle class="ping3" cx="32" cy="2" r="3" fill="#fb7185"/>
+    <circle class="ping4" cx="48" cy="2" r="3" fill="#fb7185"/>
+  </g>
+</svg>

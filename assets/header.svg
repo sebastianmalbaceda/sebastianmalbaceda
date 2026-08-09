@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 232" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Sebastián Malbaceda — perfil</title>
+  <title id="title">Sebastián Malbaceda Leyva — perfil</title>
   <desc id="desc">Ventana de terminal: quién soy, foco y estado</desc>
 
   <style>
@@ -60,7 +60,7 @@
   <!-- contenido -->
   <g class="mono">
     <text class="dim" x="72" y="86" font-size="12" letter-spacing="2">$ whoami</text>
-    <text x="72" y="128" font-size="42" font-weight="700" fill="url(#wheat)">Sebastián Malbaceda</text>
+    <text x="72" y="128" font-size="42" font-weight="700" fill="url(#wheat)">Sebastián Malbaceda Leyva</text>
     <text class="mid" x="72" y="156" font-size="14">ingeniero de software — diseña y construye software que une IA, datos y producto</text>
 
     <path class="dot-hairline" d="M72 180 H828"/>

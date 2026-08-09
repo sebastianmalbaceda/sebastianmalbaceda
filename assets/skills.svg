@@ -87,14 +87,14 @@
   </g>
 
   <g class="mono" font-size="11">
-    <text class="mid" x="590" y="116">python · tensorflow · pytorch · scikit-learn</text>
-    <text class="dim" x="590" y="140">pandas · numpy · jupyter · numpy</text>
+    <text class="mid" x="590" y="116">python · torch · tensorflow · sklearn</text>
+    <text class="dim" x="590" y="140">pandas · numpy · jupyter · huggingface</text>
 
-    <text class="mid" x="590" y="172">typescript · react · node · express</text>
-    <text class="dim" x="590" y="196">php · postgresql · prisma · docker</text>
+    <text class="mid" x="590" y="172">typescript · react · next · astro</text>
+    <text class="dim" x="590" y="196">node · express · nestjs · php</text>
 
-    <text class="mid" x="590" y="228">c · c++ · cmake · git</text>
-    <text class="dim" x="590" y="252">openCV · yolov5 · ONNX · keras</text>
+    <text class="mid" x="590" y="228">postgresql · prisma · docker · git</text>
+    <text class="dim" x="590" y="252">opencv · yolov5 · gcp · cloudflare</text>
   </g>
 
   <!-- micro-dots -->
